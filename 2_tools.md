@@ -16,6 +16,8 @@ Manipulating the camera from the code can be very frustrating sometimes, so itâ€
 # TJS Snippets
 ![](https://cdn-images-1.medium.com/max/1600/1*tf030EdMWM3EAvkGKrw45A.gif)
 
+As I always forget the functions and their parameters, I did make a list of snippets that I use every time when Iâ€™m working. Currently only available for Sublime Text (any help to port it to other IDE is welcome).
+
 
 
 
